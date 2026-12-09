@@ -1,0 +1,25 @@
+
+#include <stdio.h>
+
+void order_pair(int *a, int *b) {
+    if (*a > *b) {
+        int temp = *a;
+        *a = *b;
+        *b = temp;
+    }
+}
+
+int main(void) {
+    int a, b;
+
+    if (scanf("%d %d", &a, &b) != 2) {
+        puts("Input error");
+        return 1;
+    }
+
+    order_pair(&a, &b);
+
+    printf("%d %d\n", a, b);
+
+    return 0;
+}
